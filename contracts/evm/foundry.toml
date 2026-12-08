@@ -38,9 +38,9 @@ fail_on_revert = false
 fuzz.runs = 1024
 invariant.runs = 512
 
-# Gas reporting
-[profile.default.gas_report]
-enabled = true
+# Gas reporting. Current Foundry uses `gas_reports = [...]`; the old
+# `[profile.default.gas_report]` block was an unknown key that printed a warning
+# on every forge/cast call, so it is removed rather than left to mislead.
 
 # RPC endpoints for fork testing (load from environment)
 [rpc_endpoints]
